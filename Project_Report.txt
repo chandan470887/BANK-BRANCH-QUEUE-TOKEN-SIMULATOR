@@ -1,0 +1,37 @@
+PROJECT REPORT
+PROJECT ID: P210
+TITLE: BANK BRANCH QUEUE TOKEN SIMULATOR
+
+1. INTRODUCTION
+The Bank Branch Queue Token Simulator is a console-based C++ application. It manages customers waiting for banking services such as Deposit, Withdrawal and Enquiry. Customers receive tokens and the counter serves them in FIFO (First In First Out) order.
+
+2. OBJECTIVE
+The objective is to understand and implement class templates, dynamic memory allocation, constructors, destructors, exception handling and queue operations using standard C++.
+
+3. SOFTWARE REQUIREMENTS
+- Operating System: Windows / Linux
+- Language: C++
+- Compiler: GCC / MinGW-w64
+- Editor: Visual Studio Code (optional)
+
+4. OOP CONCEPTS USED
+- Class Template: TokenQueue<T>
+- Dynamic Memory Allocation: new and delete[]
+- Constructor and Destructor
+- Exception Handling
+- Classes and Objects
+- FIFO Queue
+
+5. WORKING
+The user selects a banking service and receives a unique token. The token is inserted at the rear of the queue. The counter removes tokens from the front, ensuring FIFO order. Arrival time is stored with each token. When the counter calls a token, waiting time is calculated as current simulated time minus arrival time.
+
+6. EXCEPTION HANDLING
+- Overflow: raised when the queue is full.
+- Underflow: raised when the queue is empty.
+- Invalid input: handled with an exception message or input validation.
+
+7. RESULT
+The program issues and calls tokens in FIFO order, displays the waiting queue, calculates simulated waiting time and handles full/empty queue conditions. Dynamic memory is released by the destructor.
+
+8. CONCLUSION
+The project demonstrates the practical use of C++ OOP concepts in a bank queue simulation. It provides a simple model of customer token management and counter service.
