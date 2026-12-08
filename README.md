@@ -37,14 +37,13 @@ Simulate a bank queue in which customers take tokens for Deposit, Withdrawal or 
 These assumptions make waiting time demonstrable in a console project and are stated explicitly for evaluation.
 
 ## How to run in VS Code / Windows
-1. Extract the ZIP file.
-2. Open the extracted `P210_Bank_Branch_Queue_Token_Simulator` folder in VS Code.
-3. Open Terminal > New Terminal.
-4. Compile:
+1. Open the extracted `P210_Bank_Branch_Queue_Token_Simulator` folder in VS Code.
+2. Open Terminal > New Terminal.
+3. Compile:
 
    `g++ main.cpp -o P210.exe`
 
-5. Run in PowerShell:
+4. Run in PowerShell:
 
    `.\P210.exe`
 
